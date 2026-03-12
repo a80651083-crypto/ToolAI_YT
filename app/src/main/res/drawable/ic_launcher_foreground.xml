@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.5"
+        android:scaleY="0.5"
+        android:translateX="27"
+        android:translateY="27">
+        <!-- Background circle -->
+        <path
+            android:fillColor="#FF7C4DFF"
+            android:pathData="M54,54m-50,0a50,50 0,1 1,100 0a50,50 0,1 1,-100 0" />
+        <!-- AI brain icon -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M54,20c-18.78,0 -34,15.22 -34,34s15.22,34 34,34s34,-15.22 34,-34S72.78,20 54,20zM54,80c-14.34,0 -26,-11.66 -26,-26s11.66,-26 26,-26s26,11.66 26,26S68.34,80 54,80zM46,46c-2.21,0 -4,1.79 -4,4s1.79,4 4,4s4,-1.79 4,-4S48.21,46 46,46zM62,46c-2.21,0 -4,1.79 -4,4s1.79,4 4,4s4,-1.79 4,-4S64.21,46 62,46zM42,62c0,0 4,8 12,8s12,-8 12,-8" />
+    </group>
+</vector>

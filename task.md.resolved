@@ -1,0 +1,12 @@
+# YouTube AI Assistant - Floating Widget App
+
+## Tasks
+
+- [/] Create implementation plan and get user approval
+- [ ] Initialize Android project with Gradle, Kotlin, and Jetpack Compose
+- [ ] Configure `AndroidManifest.xml` with required permissions and services
+- [ ] Implement `AccessibilityService` for YouTube context extraction
+- [ ] Build floating widget UI with `WindowManager` + Compose
+- [ ] Implement AI/LLM API integration (Gemini)
+- [ ] Implement state management and lifecycle handling
+- [ ] Create build script and usage instructions
